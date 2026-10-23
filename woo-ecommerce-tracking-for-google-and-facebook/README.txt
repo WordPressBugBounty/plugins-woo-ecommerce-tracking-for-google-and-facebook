@@ -154,10 +154,10 @@ Absolutely. The plugin enables you to set up and track custom events, giving you
 
 
 == Screenshots ==
-1.  
-2.  
-3.  
-4.  
+1. 
+2. 
+3. 
+4. 
 
 == Upgrade Notice ==
 
