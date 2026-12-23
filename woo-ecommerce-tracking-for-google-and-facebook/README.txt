@@ -20,7 +20,7 @@ Track sales analytics, conversions and understand consumer behavior using google
 
 == Description ==
 
-Struggling to make a data-driven action plan for your WooCommerce store? Say no more, because the solution is here: <a href ="https://bit.ly/39rAI9r" target="_blank">Enhanced Ecommerce Google Analytics for WooCommerce</a>.
+Struggling to make a data-driven action plan for your WooCommerce store? Say no more, because the solution is here: <a href ="https://www.thedotstore.com/woocommerce-enhanced-ecommerce-analytics-integration-with-conversion-tracking/?utm_source=wporg&utm_medium=freepluginlink&utm_campaign=etracking_free&utm_term=wporg_free_to_pro" target="_blank">Enhanced Ecommerce Google Analytics for WooCommerce</a>.
 
 Our plugin allows you to <strong>track every step of your customer’s journey</strong>, from product impressions to purchases, providing you with reliable insights that help to <strong>optimize your online store's performance</strong> and make effective business decisions.
 
@@ -65,11 +65,11 @@ At Dotstore, our exclusive focus is on developing WooCommerce plugins that are r
 </ul>
 Invest in our Enhanced Ecommerce Google Analytics for WooCommerce plugin and upgrade your WooCommerce store to the next level.
 
-== 📣 PREMIUM: Enhanced E-Tracking — <a href ="https://bit.ly/39rAI9r" target="_blank">Try the Pro Version Today!</a> ==
+== 📣 PREMIUM: Enhanced E-Tracking — <a href ="https://www.thedotstore.com/woocommerce-enhanced-ecommerce-analytics-integration-with-conversion-tracking/?utm_source=wporg&utm_medium=freepluginlink&utm_campaign=etracking_free&utm_term=wporg_free_to_pro" target="_blank">Try the Pro Version Today!</a> ==
 
 == ✅ NEED EVEN MORE FEATURES? ==
 
-Upgrade to Enhanced <a href ="https://bit.ly/39rAI9r" target="_blank">Ecommerce Google Analytics PRO</a> to get all the advanced features.
+Upgrade to Enhanced <a href ="https://www.thedotstore.com/woocommerce-enhanced-ecommerce-analytics-integration-with-conversion-tracking/?utm_source=wporg&utm_medium=freepluginlink&utm_campaign=etracking_free&utm_term=wporg_free_to_pro" target="_blank">Ecommerce Google Analytics PRO</a> to get all the advanced features.
 
 <li>Quick & Easy Integration with Multiple Analytics tools</li>
 <li>WooCommerce Ecommerce tracking</li>
@@ -85,7 +85,7 @@ Upgrade to Enhanced <a href ="https://bit.ly/39rAI9r" target="_blank">Ecommerce 
 🔖 <a href ="https://www.thedotstore.com/how-to-protect-your-online-store/" target="_blank">How to Protect Your Ecommerce Store from Fraud Risks & Spam</a>
 🔖 <a href ="https://www.thedotstore.com/tips-to-increase-average-order-value/" target="_blank">Ecommerce Growth Hacks to Increase Average Order Value</a>
 
-== 📣 PREMIUM: Enhanced E-Tracking — <a href ="https://bit.ly/39rAI9r" target="_blank">Try the Pro Version Today!</a> ==
+== 📣 PREMIUM: Enhanced E-Tracking — <a href ="https://www.thedotstore.com/woocommerce-enhanced-ecommerce-analytics-integration-with-conversion-tracking/?utm_source=wporg&utm_medium=freepluginlink&utm_campaign=etracking_free&utm_term=wporg_free_to_pro" target="_blank">Try the Pro Version Today!</a> ==
 
 == ☎️ CONTACT US ==
 
@@ -141,7 +141,7 @@ Open any page of your site, right-click, select Inspect → Network tab, and the
 Google Analytics requires some time to begin reflecting data. It is advised to wait at least 24 hours. If issues persist, consult the Google Analytics Help Center.
 
 = Where can I find more documentation or get support? =
-For comprehensive guides, tutorials, and FAQ, visit our <a href ="https://bit.ly/39rAI9r" target="_blank">Enhanced Ecommerce Google Analytics for WooCommerce</a> plugin page. For direct support or to provide feedback, please create a <a href="https://www.thedotstore.com/support">support ticket here</a>.
+For comprehensive guides, tutorials, and FAQ, visit our <a href ="https://www.thedotstore.com/woocommerce-enhanced-ecommerce-analytics-integration-with-conversion-tracking/?utm_source=wporg&utm_medium=freepluginlink&utm_campaign=etracking_free&utm_term=wporg_free_to_pro" target="_blank">Enhanced Ecommerce Google Analytics for WooCommerce</a> plugin page. For direct support or to provide feedback, please create a <a href="https://www.thedotstore.com/support">support ticket here</a>.
 
 = Q: How does the Enhanced Ecommerce Google Analytics for WooCommerce plugin benefit my store? =
 This plugin provides in-depth tracking of customer behavior, product impressions, and purchase activities. It allows for personalized marketing strategies, dynamic remarketing, and detailed insights into the customer journey, ultimately helping optimize store performance.
